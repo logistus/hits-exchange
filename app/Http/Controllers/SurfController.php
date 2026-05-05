@@ -164,7 +164,7 @@ class SurfController extends Controller
 
     session(['icons' => $icons]);
 
-    $icon_ids = array();
+    $icon_ids = [];
     for ($i = 0; $i <= 4; $i++) {
       array_push($icon_ids, Str::random(20));
     }
